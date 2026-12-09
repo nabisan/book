@@ -1,0 +1,13 @@
+#+OPTIONS: ^:nil
+
+book: price-level order book on tick-indexed ladders, and a venue-neutral
+stream format (Snapshot, Delta, Trade, Clear). No I/O, no clock, no logging.
+
+Architectures: x86_64, arm64.
+
+#+begin_src sh
+make check
+make bench
+#+end_src
+
+MIT, see LICENSE.
