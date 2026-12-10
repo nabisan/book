@@ -1,7 +1,9 @@
 #+OPTIONS: ^:nil
 
-book: price-level order book on tick-indexed ladders, and a venue-neutral
-stream format (Snapshot, Delta, Trade, Clear). No I/O, no clock, no logging.
+book: Price-level order book and venue-neutral stream format.
+
+Tick-indexed ladders. Snapshot, Delta, Trade, Clear with seq; deltas apply
+atomically; replace turns a top-N feed into deltas with OutOfView and Reveal.
 
 Architectures: x86_64, arm64.
 

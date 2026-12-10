@@ -9,7 +9,7 @@ repository = "https://github.com/nabisan/book"
 [dependencies]
 fixed = { git = "https://github.com/nabisan/fixed", tag = "v0.3.0" }
 time_ns = { git = "https://github.com/nabisan/time_ns", tag = "v0.2.0" }
-venue = { git = "https://github.com/nabisan/venue", rev = "38485f749c287753b76df3c39488b32bf0cac951" }
+venue = { git = "https://github.com/nabisan/venue", tag = "v0.3.1" }
 
 [dev-dependencies]
 expect_test = { git = "https://github.com/nabisan/expect_test", tag = "v0.1.0" }

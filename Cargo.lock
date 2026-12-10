@@ -91,8 +91,8 @@ dependencies = [
 
 [[package]]
 name = "venue"
-version = "0.3.0"
-source = "git+https://github.com/nabisan/venue?rev=38485f749c287753b76df3c39488b32bf0cac951#38485f749c287753b76df3c39488b32bf0cac951"
+version = "0.3.1"
+source = "git+https://github.com/nabisan/venue?tag=v0.3.1#8f67c42f49cf7c5d1fab36c0660542cb967f3ab7"
 dependencies = [
  "async_kernel",
  "bin_prot",
