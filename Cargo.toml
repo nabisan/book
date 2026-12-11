@@ -1,6 +1,6 @@
 [package]
 name = "book"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
@@ -9,7 +9,7 @@ repository = "https://github.com/nabisan/book"
 [dependencies]
 fixed = { git = "https://github.com/nabisan/fixed", tag = "v0.3.0" }
 time_ns = { git = "https://github.com/nabisan/time_ns", tag = "v0.2.0" }
-venue = { git = "https://github.com/nabisan/venue", tag = "v0.3.1" }
+venue = { git = "https://github.com/nabisan/venue", tag = "v0.4.0" }
 
 [dev-dependencies]
 expect_test = { git = "https://github.com/nabisan/expect_test", tag = "v0.1.0" }
